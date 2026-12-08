@@ -38,12 +38,12 @@ const Navbar = () => {
             <img
               src="/images/we-care-physiotherapy-logo.png"
               alt="We Care Physiotherapy - The Hands That Care"
-              className="h-14 md:h-16 w-auto object-contain"
+              className="h-16 md:h-18 w-auto object-contain"
             />
           </span>
           <span className="hidden xl:flex flex-col leading-tight">
-            <span className="font-display font-bold text-base text-foreground">We Care Physiotherapy</span>
-            <span className="font-semibold text-sm text-primary">{"& Sports Clinic"}</span>
+            <span className="font-display font-extrabold text-base uppercase tracking-wide text-primary">We Care Physiotherapy</span>
+            <span className="font-semibold text-sm text-secondary">{"& Sports Clinic"}</span>
           </span>
         </Link>
 
