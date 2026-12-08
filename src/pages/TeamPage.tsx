@@ -12,7 +12,7 @@ const team = [
     img: "/images/doctor-chandra-kaladar.jpeg",
     bio: "Dr. Chandra Kaladar leads We Care Physiotherapy with deep expertise in sports physiotherapy, dry needling, and advanced rehabilitation. Following international rehab protocols, he delivers evidence-based treatment for athletes and patients recovering from complex injuries and surgeries.",
     qualifications: "MPT (Sports), MIAP, CDNT",
-    experience: "12+ Years",
+    experience: "6+ Years",
     specialties: [
       "CERTIFIED IN REHAB: SPORTS INJURIES",
       "CERTIFIED IN: MUSCULOSKELETAL INJURIES",
@@ -140,7 +140,7 @@ const TeamPage = () => (
             </div>
             <div className="bg-card rounded-2xl p-6 border border-border/50">
               <h3 className="font-display font-bold text-lg text-foreground mb-2">Clinical Experience</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed">12+ years of practice and 8,500+ patients treated across Guntur — covering sports injuries, post-surgical rehabilitation, stroke and paralysis recovery, and chronic pain management.</p>
+              <p className="text-muted-foreground text-sm leading-relaxed">6+ years of practice and 8,500+ patients treated across Guntur — covering sports injuries, post-surgical rehabilitation, stroke and paralysis recovery, and chronic pain management.</p>
             </div>
             <div className="bg-card rounded-2xl p-6 border border-border/50">
               <h3 className="font-display font-bold text-lg text-foreground mb-2">Treatment Approach</h3>

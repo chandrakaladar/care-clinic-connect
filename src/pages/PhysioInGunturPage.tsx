@@ -38,7 +38,7 @@ const treatments = [
 const areasList = ["Kothapeta", "Brodipet", "Arundelpet", "Lakshmipuram", "Gunturvari Thota", "Pattabhipuram", "Sangadigunta", "Nallapadu Road"];
 
 const faqs = [
-  { q: "Which is the best physio clinic in Guntur?", a: "We Care Physiotherapy & Sports & Chiropractic Clinic in Kothapeta, Guntur is a trusted physiotherapy centre with 12+ years of experience, 8,500+ patients treated and international rehab protocols. Call 073308 33964 to book an assessment." },
+  { q: "Which is the best physio clinic in Guntur?", a: "We Care Physiotherapy & Sports & Chiropractic Clinic in Kothapeta, Guntur is a trusted physiotherapy centre with 6+ years of experience, 8,500+ patients treated and international rehab protocols. Call 073308 33964 to book an assessment." },
   { q: "How do I find a physiotherapist near me in Guntur?", a: "If you are searching for a physiotherapist near you in Guntur, our clinic is centrally located at Door No 13, 5-18, 4th Lane, Kothapeta — minutes from Brodipet, Arundelpet and Lakshmipuram. Same-day appointments are usually available." },
   { q: "Do I need a doctor's referral for physio in Guntur?", a: "No referral is required. You can directly call or WhatsApp us and our chief physiotherapists will assess your condition and design a personalised treatment plan the same day." },
   { q: "What conditions does a physiotherapist in Guntur treat?", a: "We treat back pain, knee pain, cervical pain, sciatica, sports injuries, post-surgery cases, stroke and paralysis, frozen shoulder, Bell's palsy, arthritis and chronic pain — using evidence-based protocols." },
@@ -107,7 +107,7 @@ const PhysioInGunturPage = () => {
               Physio in Guntur — Expert Physiotherapy & Rehabilitation
             </h1>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Searching for the best <strong>physio in Guntur</strong>? We Care Physiotherapy & Sports & Chiropractic Clinic in Kothapeta offers advanced chiropractic, dry needling, myofascial release, cupping therapy and paralysis treatment — all following international rehab protocols. 12+ years of trusted care for patients across Guntur.
+              Searching for the best <strong>physio in Guntur</strong>? We Care Physiotherapy & Sports & Chiropractic Clinic in Kothapeta offers advanced chiropractic, dry needling, myofascial release, cupping therapy and paralysis treatment — all following international rehab protocols. 6+ years of trusted care for patients across Guntur.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg" className="gap-2 bg-secondary hover:bg-secondary/90 text-secondary-foreground shadow-lg shadow-secondary/20">
@@ -133,7 +133,7 @@ const PhysioInGunturPage = () => {
           </ScrollReveal>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { icon: Award, title: "12+ Years Experience", desc: "Chief physiotherapists Dr. R. Chandra Kaladar and Dr. M. Sailaja bring 12+ years and 8,500+ patients treated across Guntur." },
+              { icon: Award, title: "6+ Years Experience", desc: "Chief physiotherapists Dr. R. Chandra Kaladar and Dr. M. Sailaja bring 6+ years and 8,500+ patients treated across Guntur." },
               { icon: Shield, title: "International Protocols", desc: "Every treatment follows international rehab protocols — evidence-based care you can trust, right here in Guntur." },
               { icon: Users, title: "Patient-First Approach", desc: "Personalised recovery plans for athletes, elderly, post-surgery and paralysis patients — everyone gets focused one-on-one care." },
             ].map((item, i) => (
