@@ -102,7 +102,7 @@ const ChiropractorGunturPage = () => {
               Chiropractor in Guntur — Advanced Chiropractic & Osteopathy Care
             </h1>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Looking for a trusted <strong>chiropractor in Guntur</strong>? We Care Physiotherapy & Sports & Chiropractic Clinic in Kothapeta offers advanced chiropractic adjustments, osteopathic mobilisation and biomechanical spine correction — all following international rehab protocols, with 12+ years of trusted care.
+              Looking for a trusted <strong>chiropractor in Guntur</strong>? We Care Physiotherapy & Sports & Chiropractic Clinic in Kothapeta offers advanced chiropractic adjustments, osteopathic mobilisation and biomechanical spine correction — all following international rehab protocols, with 6+ years of trusted care.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg" className="gap-2 bg-secondary hover:bg-secondary/90 text-secondary-foreground shadow-lg shadow-secondary/20">

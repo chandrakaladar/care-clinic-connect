@@ -9,7 +9,7 @@ const values = [
   "Advanced Chiropractic & Osteopathy, Dry Needling, and Cupping Therapy",
   "Myofascial Release and specialized soft tissue techniques",
   "Paralysis Treatment and comprehensive neurological rehabilitation",
-  "Compassionate team with 12+ years of clinical experience",
+  "Compassionate team with 6+ years of clinical experience",
   "Open daily until 11 PM for your convenience",
   "Affordable and accessible healthcare for all ages",
 ];
@@ -18,7 +18,7 @@ const AboutPage = () => (
   <>
     <SEOHead
       title="About Us | We Care Physiotherapy Guntur"
-      description="12+ years of expert physiotherapy in Guntur. 8,500+ patients treated, 97% recovery rate. International rehab protocols."
+      description="6+ years of expert physiotherapy in Guntur. 8,500+ patients treated, 97% recovery rate. International rehab protocols."
       canonical="/about"
     />
     <section className="bg-surface-warm py-16 md:py-24">
@@ -29,7 +29,7 @@ const AboutPage = () => (
             About We Care Physiotherapy Clinic in Guntur
           </h1>
           <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-            We Care Physiotherapy & Sports & Chiropractic Clinic is a leading rehabilitation centre in Guntur, Andhra Pradesh, specializing in Advanced Chiropractic & Osteopathy, Dry Needling, Myofascial Release, Cupping Therapy, and Paralysis Treatment. Over the past 12 years, we have helped more than 8,500 patients recover from pain, injuries, and surgeries.
+            We Care Physiotherapy & Sports & Chiropractic Clinic is a leading rehabilitation centre in Guntur, Andhra Pradesh, specializing in Advanced Chiropractic & Osteopathy, Dry Needling, Myofascial Release, Cupping Therapy, and Paralysis Treatment. Over the past 6 years, we have helped more than 8,500 patients recover from pain, injuries, and surgeries.
           </p>
           <p className="inline-block bg-primary/10 text-primary font-semibold text-sm px-4 py-2 rounded-full mb-8">
             We Follow International Rehab Protocols
