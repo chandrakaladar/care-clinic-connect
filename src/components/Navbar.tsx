@@ -33,12 +33,18 @@ const Navbar = () => {
       }`}
     >
       <div className="container flex items-center justify-between h-16 md:h-20">
-        <Link to="/" className="flex items-center shrink-0 rounded-md bg-white px-2 py-0.5">
-          <img
-            src="/images/we-care-physiotherapy-logo.png"
-            alt="We Care Physiotherapy - The Hands That Care"
-            className="h-14 md:h-16 w-auto object-contain"
-          />
+        <Link to="/" className="flex items-center gap-3 shrink-0">
+          <span className="flex items-center rounded-md bg-white px-2 py-0.5">
+            <img
+              src="/images/we-care-physiotherapy-logo.png"
+              alt="We Care Physiotherapy - The Hands That Care"
+              className="h-14 md:h-16 w-auto object-contain"
+            />
+          </span>
+          <span className="hidden xl:flex flex-col leading-tight">
+            <span className="font-display font-bold text-base text-foreground">We Care Physiotherapy</span>
+            <span className="font-semibold text-sm text-primary">{"& Sports Clinic"}</span>
+          </span>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-1">

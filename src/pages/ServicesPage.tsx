@@ -1,6 +1,6 @@
 import { Link } from "@/lib/router-compat";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Bone, Activity, Brain, Heart, Zap, Hand, Droplets, Flame, Baby, Footprints, CircleDot, Waves, BedDouble, Scissors } from "lucide-react";
+import { ArrowRight, Bone, Activity, Brain, Heart, Zap, Hand, Droplets, Flame, Baby, Footprints, CircleDot, Sparkles, BedDouble, Scissors } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
 import SEOHead from "@/components/SEOHead";
 import { motion } from "framer-motion";
@@ -16,7 +16,7 @@ const services = [
   { icon: Hand, title: "Myofascial Release & Massage Therapy", desc: "Specialized soft tissue techniques including myofascial release and therapeutic massage to break adhesions, improve tissue mobility, and reduce pain.", benefits: ["Fascia mobilization", "Deep tissue massage", "Scar tissue management", "Improved range of motion"] },
   { icon: Flame, title: "Cupping & Heat Therapy", desc: "Traditional cupping therapy combined with heat modalities to improve blood flow, reduce inflammation, and promote deep tissue healing.", benefits: ["Improved circulation", "Inflammation reduction", "Deep tissue healing", "Muscle relaxation"] },
   { icon: Zap, title: "Pain Management", desc: "Drug-free approaches for chronic and acute pain including sciatica, cervical spondylosis, fibromyalgia, back pain, knee pain, hip pain, and foot & ankle pain.", benefits: ["Back & neck pain relief", "Sciatica treatment", "Knee & hip pain management", "Foot & ankle rehabilitation"] },
-  { icon: Waves, title: "Hydrotherapy & Aquatic Physiotherapy", desc: "Water-based rehabilitation programs that use buoyancy and resistance to improve mobility, strength, and recovery with minimal joint stress.", benefits: ["Low-impact rehabilitation", "Improved mobility", "Post-surgical aquatic rehab", "Arthritis management"] },
+  { icon: Sparkles, title: "Advanced Pain Relief Therapy", desc: "Advanced modalities for faster pain relief and healing: laser therapy for accelerated recovery, electrotherapy (TENS, IFT, ultrasound) for chronic pain and nerve stimulation, and dry needling with cupping for myofascial release and muscle recovery.", benefits: ["Laser therapy for accelerated healing", "Electrotherapy: TENS, IFT & ultrasound", "Dry needling & cupping", "Myofascial release & muscle recovery"] },
   { icon: CircleDot, title: "Balance Exercise Therapy", desc: "Targeted balance and proprioception training to prevent falls, improve stability, and restore confidence in movement — especially for elderly patients.", benefits: ["Fall prevention", "Vestibular rehabilitation", "Proprioception training", "Stability improvement"] },
   { icon: Baby, title: "Paediatric Physiotherapy", desc: "Gentle, age-appropriate physiotherapy for children with developmental delays, cerebral palsy, sports injuries, and postural concerns.", benefits: ["Developmental delay support", "Cerebral palsy rehab", "Postural correction", "Motor skill development"] },
   { icon: Footprints, title: "Geriatric Physiotherapy", desc: "Specialized elderly care focusing on mobility preservation, fall prevention, joint health, and maintaining independence through safe, guided exercise programs.", benefits: ["Mobility preservation", "Joint health maintenance", "Strength building", "Independence support"] },
