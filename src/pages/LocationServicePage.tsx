@@ -123,7 +123,7 @@ const LocationServicePage = () => {
                 {area.landmarks.map((l) => (
                   <li key={l} className="flex items-start gap-2"><MapPin className="w-4 h-4 mt-0.5 text-primary shrink-0" /> {l}</li>
                 ))}
-                <li className="flex items-start gap-2"><Clock className="w-4 h-4 mt-0.5 text-primary shrink-0" /> Open daily till 11 PM — flexible for working professionals in {area.name}.</li>
+                <li className="flex items-start gap-2"><Clock className="w-4 h-4 mt-0.5 text-primary shrink-0" /> Open daily 7 AM - 11 PM — flexible for working professionals in {area.name}.</li>
               </ul>
             </section>
           </ScrollReveal>

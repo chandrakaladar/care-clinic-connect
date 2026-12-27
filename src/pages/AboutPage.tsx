@@ -10,7 +10,7 @@ const values = [
   "Myofascial Release and specialized soft tissue techniques",
   "Paralysis Treatment and comprehensive neurological rehabilitation",
   "Compassionate team with 6+ years of clinical experience",
-  "Open daily until 11 PM for your convenience",
+  "Open daily 7 AM - 11 PM for your convenience",
   "Affordable and accessible healthcare for all ages",
 ];
 

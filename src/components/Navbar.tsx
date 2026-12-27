@@ -10,6 +10,7 @@ const navLinks = [
   { label: "Our Team", path: "/team" },
   { label: "Testimonials", path: "/testimonials" },
   { label: "Blog", path: "/blog" },
+  { label: "FAQ", path: "/faq" },
   { label: "Contact", path: "/contact" },
 ];
 

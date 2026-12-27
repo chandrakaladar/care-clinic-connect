@@ -44,7 +44,7 @@ const faqs = [
   { q: "What conditions does a physiotherapist in Guntur treat?", a: "We treat back pain, knee pain, cervical pain, sciatica, sports injuries, post-surgery cases, stroke and paralysis, frozen shoulder, Bell's palsy, arthritis and chronic pain — using evidence-based protocols." },
   { q: "Do you provide physio at home in Guntur?", a: "Yes. We provide home-visit physiotherapy across Guntur for post-surgery, stroke, paralysis, elderly and bed-ridden patients. The therapist brings portable IFT, ultrasound and dry needling equipment." },
   { q: "How much does a physio session cost in Guntur?", a: "Session pricing depends on your condition and the treatment modalities used. Call us for a transparent quote — package rates are available for rehab courses." },
-  { q: "What are your clinic timings in Guntur?", a: "We are open daily and close at 11 PM, with flexible timings for working professionals. Call 073308 33964 to confirm your preferred slot." },
+  { q: "What are your clinic timings in Guntur?", a: "Open daily 7 AM - 11 PM; appointment required. Call 073308 33964 to confirm your preferred slot." },
 ];
 
 const PhysioInGunturPage = () => {
@@ -66,7 +66,7 @@ const PhysioInGunturPage = () => {
       },
       areaServed: areasList.map((a) => ({ "@type": "Place", name: `${a}, Guntur` })),
       medicalSpecialty: "Physiotherapy",
-      openingHours: "Mo-Su 08:00-23:00",
+      openingHours: "Mo-Su 07:00-23:00",
       url: "https://wecarephysioclinic.com/physio-in-guntur",
     },
     {
@@ -89,7 +89,7 @@ const PhysioInGunturPage = () => {
     <>
       <SEOHead
         title="Physio in Guntur | Best Physiotherapy Clinic in Guntur"
-        description="Looking for physio in Guntur? We Care Physiotherapy offers chiropractic, dry needling, cupping, paralysis & post-surgery rehab. Open daily till 11 PM. Call 7330833964."
+        description="Looking for physio in Guntur? We Care Physiotherapy offers chiropractic, dry needling, cupping, paralysis & post-surgery rehab. Open daily 7 AM - 11 PM. Call 7330833964."
         canonical="/physio-in-guntur"
         jsonLd={jsonLd}
       />
@@ -241,7 +241,7 @@ const PhysioInGunturPage = () => {
             <div className="space-y-4 text-muted-foreground">
               <p className="flex items-start gap-3"><MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" /> Door No 13, 5-18, 4th Lane, near Kamaraju Diagnostic Centre, Gunturvari Thota, Kothapeta, Guntur, Andhra Pradesh 522001</p>
               <p className="flex items-start gap-3"><Phone className="w-5 h-5 text-primary shrink-0 mt-0.5" /> <a href={`tel:${PHONE_TEL}`} className="hover:text-primary">{PHONE}</a> / 070364 67752</p>
-              <p className="flex items-start gap-3"><Clock className="w-5 h-5 text-primary shrink-0 mt-0.5" /> Open daily, closes 11 PM — flexible timings for working professionals.</p>
+              <p className="flex items-start gap-3"><Clock className="w-5 h-5 text-primary shrink-0 mt-0.5" /> Open daily 7 AM - 11 PM — flexible timings for working professionals.</p>
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
               <Button asChild size="lg" className="gap-2"><a href={`tel:${PHONE_TEL}`}><Phone className="w-4 h-4" /> Call {PHONE}</a></Button>

@@ -21,6 +21,7 @@ const Footer = () => (
             { label: "Services", path: "/services" },
             { label: "Our Team", path: "/team" },
             { label: "Blog", path: "/blog" },
+            { label: "FAQ", path: "/faq" },
             { label: "Contact", path: "/contact" },
           ].map((l) => (
             <Link key={l.path} to={l.path} className="text-secondary-foreground/70 hover:text-secondary-foreground transition-colors">
@@ -56,7 +57,7 @@ const Footer = () => (
             <MapPin className="w-4 h-4 mt-0.5 shrink-0" /> Door No: 13, 5-18, 4th Lane, Kothapeta, Guntur, AP 522001
           </div>
           <div className="flex items-start gap-2">
-            <Clock className="w-4 h-4 mt-0.5 shrink-0" /> Open daily · Closes 11 PM
+            <Clock className="w-4 h-4 mt-0.5 shrink-0" /> Open daily 7 AM - 11 PM
           </div>
         </div>
       </div>

@@ -1,18 +1,45 @@
-# We Care Physiotherapy & Sports & Chiropractic Clinic — Guntur
+# We Care Physiotherapy Clinic
 
-> Advanced physiotherapy, chiropractic, and rehabilitation clinic in Kothapeta, Guntur, Andhra Pradesh. Specializes in dry needling, myofascial release, cupping therapy, sports rehab, paralysis treatment, and post-surgery recovery — following international rehab protocols.
+> Physiotherapy, sports injury rehabilitation, chiropractic, and osteopathy clinic in Kothapeta, Guntur, Andhra Pradesh. Follows international rehabilitation protocols.
+
+## Clinic Details
+- Clinic Name: We Care Physiotherapy Clinic
+- Address: Door No 13, 5-18, 4th Lane, near Kamaraju Diagnostic Centre, Gunturvari Thota, Kothapeta, Guntur 522001
+- Phones: 7330833964, 7036467752
+- Email: chandrakaladar@gmail.com
+- Hours: Open daily 07:00-23:00 (7 AM - 11 PM), appointment required
+- Doctors: Dr R Chandrakaladar and Dr M Sailaja (MPT Sports)
+
+## Websites
+- https://wecarephysioclinic.com
+- https://wecarephysiocliniccom.lovable.app
+
+## Services
+- Physiotherapy for back pain and sciatica
+- ACL and sports injury rehabilitation
+- Frozen shoulder treatment
+- Dry needling
+- Cupping therapy
+- IASTM (Instrument-Assisted Soft Tissue Mobilization)
+- Orthopedic physiotherapy
+- Neurological rehabilitation (stroke and paralysis treatment)
+- Post-surgery rehabilitation (including knee replacement rehab)
+- Advanced chiropractic and osteopathy
+- Myofascial release and massage therapy
+- Pain management and advanced pain relief therapy (laser therapy, TENS, IFT, ultrasound)
+- Balance exercise therapy
+- Paediatric physiotherapy
+- Geriatric physiotherapy
+- Inpatient rehabilitation
+- Occupational therapy
+- Home visit physiotherapy in Guntur
 
 ## Pages
+- [FAQ](/faq): Frequently asked questions about the clinic, timings, services, location, and booking.
 - [Home](/): Clinic overview, services, doctors, and contact options.
-- [About Us](/about): Mission, values, and the international rehab protocols we follow.
-- [Services](/services): 15+ services — orthopedic, sports, neuro, post-surgery, chiropractic, dry needling, cupping, myofascial release, paediatric, geriatric, pain management, and more.
-- [Our Doctors](/team): Dr. R. Chandra Kaladar and Dr. M. Sailaja — Chief Physiotherapists, MPT (Sports), MIAP, CDNT.
-- [Testimonials](/testimonials): Patient success stories and reviews.
-- [Blog](/blog): Health tips, recovery guides, and physiotherapy articles.
-- [Contact](/contact): Book appointment, phone, WhatsApp, address, and FAQs.
-
-## Contact
-- Phone: 073308 33964 / 070364 67752
-- Email: chandrakaladar@gmail.com
-- Address: Door No 13, 5-18, 4th Lane, near Kamaraju Diagnostic Centre, Gunturvari Thota, Kothapeta, Guntur, AP 522001
-- Hours: Open daily, closes 11 PM
+- [About Us](/about): Mission, values, and international rehab protocols.
+- [Services](/services): Full list of physiotherapy, sports rehab, chiropractic, and rehabilitation services.
+- [Our Team](/team): Profiles of Dr R Chandrakaladar and Dr M Sailaja (MPT Sports).
+- [Testimonials](/testimonials): Patient success stories from the Guntur clinic.
+- [Blog](/blog): Guides on back pain, knee pain, post-surgery rehab, IFT physiotherapy, and when to see a physiotherapist.
+- [Contact](/contact): Book an appointment, phone numbers, WhatsApp, address, map, and FAQs.

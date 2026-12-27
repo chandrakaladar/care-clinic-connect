@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ChiropractorInGunturRouteImport } from './routes/chiropractor-in-guntur'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as FaqRouteImport } from './routes/faq'
 import { Route as PhysioInGunturRouteImport } from './routes/physio-in-guntur'
 import { Route as TeamRouteImport } from './routes/team'
 import { Route as TestimonialsRouteImport } from './routes/testimonials'
@@ -45,6 +46,11 @@ const ChiropractorInGunturRoute = ChiropractorInGunturRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PhysioInGunturRoute = PhysioInGunturRouteImport.update({
@@ -125,6 +131,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/chiropractor-in-guntur': typeof ChiropractorInGunturRoute
   '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
   '/physio-in-guntur': typeof PhysioInGunturRoute
   '/team': typeof TeamRoute
   '/testimonials': typeof TestimonialsRoute
@@ -144,6 +151,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/chiropractor-in-guntur': typeof ChiropractorInGunturRoute
   '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
   '/physio-in-guntur': typeof PhysioInGunturRoute
   '/team': typeof TeamRoute
   '/testimonials': typeof TestimonialsRoute
@@ -164,6 +172,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/chiropractor-in-guntur': typeof ChiropractorInGunturRoute
   '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
   '/physio-in-guntur': typeof PhysioInGunturRoute
   '/team': typeof TeamRoute
   '/testimonials': typeof TestimonialsRoute
@@ -185,6 +194,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/chiropractor-in-guntur'
     | '/contact'
+    | '/faq'
     | '/physio-in-guntur'
     | '/team'
     | '/testimonials'
@@ -204,6 +214,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/chiropractor-in-guntur'
     | '/contact'
+    | '/faq'
     | '/physio-in-guntur'
     | '/team'
     | '/testimonials'
@@ -223,6 +234,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/chiropractor-in-guntur'
     | '/contact'
+    | '/faq'
     | '/physio-in-guntur'
     | '/team'
     | '/testimonials'
@@ -243,6 +255,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   ChiropractorInGunturRoute: typeof ChiropractorInGunturRoute
   ContactRoute: typeof ContactRoute
+  FaqRoute: typeof FaqRoute
   PhysioInGunturRoute: typeof PhysioInGunturRoute
   TeamRoute: typeof TeamRoute
   TestimonialsRoute: typeof TestimonialsRoute
@@ -286,6 +299,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/physio-in-guntur': {
@@ -387,6 +407,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   ChiropractorInGunturRoute: ChiropractorInGunturRoute,
   ContactRoute: ContactRoute,
+  FaqRoute: FaqRoute,
   PhysioInGunturRoute: PhysioInGunturRoute,
   TeamRoute: TeamRoute,
   TestimonialsRoute: TestimonialsRoute,

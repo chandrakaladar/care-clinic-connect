@@ -37,7 +37,7 @@ const faqs = [
   { q: "What conditions does a chiropractor treat?", a: "Chiropractic care is effective for back pain, neck pain, slipped disc, sciatica, spinal misalignment, postural problems, joint stiffness and headaches that originate from the spine." },
   { q: "How many chiropractic sessions will I need?", a: "Many patients feel noticeable relief within 3–5 adjustments. A full corrective course typically runs 8–12 sessions, followed by maintenance visits if needed." },
   { q: "Do you combine chiropractic with physiotherapy?", a: "Yes. Every chiropractic plan at our Guntur clinic is supported with physiotherapy, myofascial release, dry needling and corrective exercises so the results last." },
-  { q: "What are your clinic timings?", a: "We are open daily and close at 11 PM, with flexible slots for working professionals. Call 073308 33964 to confirm your preferred time." },
+  { q: "What are your clinic timings?", a: "Open daily 7 AM - 11 PM; appointment required. Call 073308 33964 to confirm your preferred time." },
 ];
 
 const ChiropractorGunturPage = () => {
@@ -61,7 +61,7 @@ const ChiropractorGunturPage = () => {
       },
       areaServed: { "@type": "Place", name: "Guntur, Andhra Pradesh" },
       medicalSpecialty: ["Chiropractic", "Osteopathy", "Physiotherapy"],
-      openingHours: "Mo-Su 08:00-23:00",
+      openingHours: "Mo-Su 07:00-23:00",
       url: "https://wecarephysioclinic.com/chiropractor-in-guntur",
     },
     {
@@ -223,7 +223,7 @@ const ChiropractorGunturPage = () => {
             <div className="space-y-4 text-muted-foreground">
               <p className="flex items-start gap-3"><MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" /> Door No 13, 5-18, 4th Lane, near Kamaraju Diagnostic Centre, Gunturvari Thota, Kothapeta, Guntur, Andhra Pradesh 522001</p>
               <p className="flex items-start gap-3"><Phone className="w-5 h-5 text-primary shrink-0 mt-0.5" /> <a href={`tel:${PHONE_TEL}`} className="hover:text-primary">{PHONE}</a> / 070364 67752</p>
-              <p className="flex items-start gap-3"><Clock className="w-5 h-5 text-primary shrink-0 mt-0.5" /> Open daily, closes 11 PM — flexible timings for working professionals.</p>
+              <p className="flex items-start gap-3"><Clock className="w-5 h-5 text-primary shrink-0 mt-0.5" /> Open daily 7 AM - 11 PM — flexible timings for working professionals.</p>
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
               <Button asChild size="lg" className="gap-2"><a href={`tel:${PHONE_TEL}`}><Phone className="w-4 h-4" /> Call {PHONE}</a></Button>

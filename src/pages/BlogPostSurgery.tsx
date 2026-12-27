@@ -196,7 +196,7 @@ const BlogPostSurgery = () => (
               Start Your Post-Surgery Rehab in Guntur
             </h2>
             <p className="text-muted-foreground mb-6 max-w-xl mx-auto">
-              Clinic sessions or home visits — We Care Physiotherapy &amp; Chiropractic Clinic, Kothapeta. Open daily till 11 PM.
+              Clinic sessions or home visits — We Care Physiotherapy &amp; Chiropractic Clinic, Kothapeta. Open daily 7 AM - 11 PM.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <Button asChild size="lg" className="gap-2">

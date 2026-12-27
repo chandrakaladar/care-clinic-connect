@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     q: "Where can I consult a physiotherapist in Guntur?",
-    a: "We Care Physiotherapy & Chiropractic Clinic in Kothapeta, Guntur offers assessments daily till 11 PM. Call 073308 33964 or WhatsApp to book.",
+    a: "We Care Physiotherapy & Chiropractic Clinic in Kothapeta, Guntur. Open daily 7 AM - 11 PM, appointment required. Call 073308 33964 or WhatsApp to book.",
   },
 ];
 
@@ -185,7 +185,7 @@ const BlogPostWhenToSee = () => (
               Don't Wait for the Pain to Worsen
             </h2>
             <p className="text-muted-foreground mb-6 max-w-xl mx-auto">
-              Book an assessment at We Care Physiotherapy &amp; Chiropractic Clinic, Kothapeta, Guntur. Open daily till 11 PM.
+              Book an assessment at We Care Physiotherapy &amp; Chiropractic Clinic, Kothapeta, Guntur. Open daily 7 AM - 11 PM.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <Button asChild size="lg" className="gap-2">
@@ -222,7 +222,7 @@ const BlogPostWhenToSee = () => (
               You do not need a doctor's referral to see a physiotherapist in India. At We Care Physiotherapy in Kothapeta, Guntur, your first visit is a one-on-one assessment with our chief physiotherapists — they will explain what is causing your problem, whether physiotherapy can help, and how many sessions you are likely to need.
             </p>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              The clinic is centrally located near Kamaraju Diagnostic Centre, Gunturvari Thota, and is open daily until 11 PM. Same-day appointments are usually available — call 073308 33964 or send us a WhatsApp message to book.
+              The clinic is centrally located near Kamaraju Diagnostic Centre, Gunturvari Thota. Open daily 7 AM - 11 PM. Same-day appointments are usually available — call 073308 33964 or send us a WhatsApp message to book.
             </p>
           </div>
         </ScrollReveal>

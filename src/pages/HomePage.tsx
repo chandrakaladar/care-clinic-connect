@@ -137,7 +137,7 @@ const HomePage = () => (
         </ScrollReveal>
         <ScrollReveal delay={0.08}>
           <p className="text-primary font-semibold text-xs tracking-wide uppercase mb-1">Open Daily</p>
-          <p className="text-foreground text-sm font-medium">Open every day, closes 11 PM — flexible timings for working professionals</p>
+          <p className="text-foreground text-sm font-medium">Open daily 7 AM - 11 PM — flexible timings for working professionals</p>
         </ScrollReveal>
         <ScrollReveal delay={0.16}>
           <p className="text-primary font-semibold text-xs tracking-wide uppercase mb-1">Book a Visit</p>

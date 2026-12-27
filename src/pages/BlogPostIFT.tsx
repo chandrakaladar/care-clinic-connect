@@ -257,7 +257,7 @@ const BlogPostIFT = () => (
                 "Every session supervised by a qualified physiotherapist — never by an assistant",
                 "Combined with advanced chiropractic, dry needling & cupping for faster recovery",
                 "Central location in Kothapeta, Guntur — easy access from all parts of the city",
-                "Open daily till 11 PM to fit around your work schedule",
+                "Open daily 7 AM - 11 PM to fit around your work schedule",
                 "Transparent pricing with no hidden charges",
               ].map((point) => (
                 <li key={point} className="flex items-start gap-3">
@@ -289,7 +289,7 @@ const BlogPostIFT = () => (
             </h2>
             <p className="text-muted-foreground mb-6 max-w-xl mx-auto">
               Get expert IFT therapy at We Care Physiotherapy &amp; Chiropractic Clinic,
-              Kothapeta, Guntur. Open daily till 11 PM.
+              Kothapeta, Guntur. Open daily 7 AM - 11 PM.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <Button asChild size="lg" className="gap-2">
@@ -325,7 +325,7 @@ const BlogPostIFT = () => (
               At We Care Physiotherapy in Kothapeta, Guntur, IFT is never used as a stand-alone treatment. Your session begins with a one-on-one assessment by our chief physiotherapists, after which IFT is combined with manual therapy, dry needling, or a supervised exercise program depending on your diagnosis.
             </p>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              A typical IFT session lasts 15–20 minutes, and most treatment plans run 6–12 sessions. The clinic is open daily until 11 PM, so working professionals can attend after office hours. Call 073308 33964 to check same-day availability.
+              A typical IFT session lasts 15–20 minutes, and most treatment plans run 6–12 sessions. Open daily 7 AM - 11 PM, so working professionals can attend after office hours. Call 073308 33964 to check same-day availability.
             </p>
           </div>
         </ScrollReveal>

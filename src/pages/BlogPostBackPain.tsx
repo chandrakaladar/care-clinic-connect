@@ -200,7 +200,7 @@ const BlogPostBackPain = () => (
               Get Expert Back Pain Treatment in Guntur
             </h2>
             <p className="text-muted-foreground mb-6 max-w-xl mx-auto">
-              Visit We Care Physiotherapy &amp; Chiropractic Clinic, Kothapeta, Guntur. Open daily till 11 PM.
+              Visit We Care Physiotherapy &amp; Chiropractic Clinic, Kothapeta, Guntur. Open daily 7 AM - 11 PM.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <Button asChild size="lg" className="gap-2">
@@ -237,7 +237,7 @@ const BlogPostBackPain = () => (
               If your back pain has lasted more than two weeks, is spreading down your leg, or is disturbing your sleep, it is time for a professional assessment. At We Care Physiotherapy in Kothapeta, Guntur, our chief physiotherapists first identify whether your pain is muscular, disc-related, or postural — then build a plan that may include manual therapy, dry needling, IFT, and a graded exercise program like the one above.
             </p>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              We see patients from Kothapeta, Brodipet, Arundelpet, Lakshmipuram and across Guntur. The clinic is open daily until 11 PM. Call 073308 33964 or WhatsApp us to book an assessment — no doctor's referral is needed.
+              We see patients from Kothapeta, Brodipet, Arundelpet, Lakshmipuram and across Guntur. Open daily 7 AM - 11 PM. Call 073308 33964 or WhatsApp us to book an assessment — no doctor's referral is needed.
             </p>
           </div>
         </ScrollReveal>

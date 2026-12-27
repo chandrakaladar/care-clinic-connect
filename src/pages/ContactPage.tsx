@@ -14,7 +14,7 @@ const faqs = [
   { q: "Do I need a doctor's referral for physiotherapy?", a: "No, you can directly visit We Care Physiotherapy Clinic in Guntur without a referral. However, if you're recovering from surgery, bringing your medical reports helps us create a better treatment plan." },
   { q: "How many sessions will I need?", a: "The number of sessions depends on your condition, severity, and goals. Typically, patients see improvement within 4–8 sessions. Our physiotherapist will discuss a personalized treatment plan during your first visit." },
   { q: "What services do you specialize in?", a: "We specialize in Advanced Chiropractic & Osteopathy, Dry Needling, Myofascial Release, Cupping Therapy, Paralysis Treatment, Sports Rehab, and many more — all following international rehabilitation protocols." },
-  { q: "What are your clinic hours?", a: "We are open daily and close at 11 PM. Walk-ins are welcome, but we recommend booking an appointment to avoid waiting. Call us at 073308 33964." },
+  { q: "What are your clinic hours?", a: "Open daily 7 AM - 11 PM, appointment required. Call us at 073308 33964 to book." },
   { q: "Do you accept health insurance?", a: "Yes, we work with most major health insurance providers. Please contact us with your insurance details and we'll help you understand your coverage for physiotherapy treatment." },
 ];
 
@@ -96,7 +96,7 @@ const ContactPage = () => {
     <>
       <SEOHead
         title="Contact Us | Book Appointment in Guntur"
-        description="Book an appointment at We Care Physiotherapy in Kothapeta, Guntur. Call 073308 33964, WhatsApp, or fill our form. Open till 11 PM."
+        description="Book an appointment at We Care Physiotherapy in Kothapeta, Guntur. Call 073308 33964, WhatsApp, or fill our form. Open daily 7 AM - 11 PM."
         canonical="/contact"
         jsonLd={[
           {
@@ -118,7 +118,7 @@ const ContactPage = () => {
               longitude: "80.4365",
             },
             telephone: "+917330833964",
-            openingHours: "Mo-Su 00:00-23:00",
+            openingHours: "Mo-Su 07:00-23:00",
             url: "https://wecarephysioclinic.com/contact",
             areaServed: {
               "@type": "City",
@@ -158,7 +158,7 @@ const ContactPage = () => {
                   { icon: Phone, label: "070364 67752", href: "tel:+917036467752" },
                   { icon: Mail, label: "chandrakaladar@gmail.com", href: "mailto:chandrakaladar@gmail.com" },
                   { icon: MapPin, label: "Door No: 13, 5-18, 4th Lane, near Kamaraju Diagnostic Centre, Gunturvari Thota, Kothapeta, Guntur, AP 522001" },
-                  { icon: Clock, label: "Open daily · Closes 11 PM" },
+                  { icon: Clock, label: "Open daily 7 AM - 11 PM" },
                 ].map((item) => (
                   <div key={item.label} className="flex items-start gap-3">
                     <div className="w-10 h-10 rounded-lg bg-teal-soft flex items-center justify-center shrink-0">

@@ -189,7 +189,7 @@ const BlogPostKneePain = () => (
               Treat Your Knee Pain in Guntur
             </h2>
             <p className="text-muted-foreground mb-6 max-w-xl mx-auto">
-              Book a knee assessment at We Care Physiotherapy &amp; Chiropractic Clinic, Kothapeta. Open daily till 11 PM.
+              Book a knee assessment at We Care Physiotherapy &amp; Chiropractic Clinic, Kothapeta. Open daily 7 AM - 11 PM.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <Button asChild size="lg" className="gap-2">
@@ -226,7 +226,7 @@ const BlogPostKneePain = () => (
               Knee problems respond best when treatment matches the cause — osteoarthritis, ligament injury, meniscus damage, and post-surgical stiffness all need different approaches. At We Care Physiotherapy in Kothapeta, Guntur, your first visit includes a movement and strength assessment, after which your physiotherapist sets realistic weekly goals with you.
             </p>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              Our doctors are certified in joint replacement and pain management rehabilitation, and post-operative knee replacement rehab is one of our core specialties. Open daily until 11 PM — call 073308 33964 to book your knee assessment.
+              Our doctors are certified in joint replacement and pain management rehabilitation, and post-operative knee replacement rehab is one of our core specialties. Open daily 7 AM - 11 PM — call 073308 33964 to book your knee assessment.
             </p>
           </div>
         </ScrollReveal>

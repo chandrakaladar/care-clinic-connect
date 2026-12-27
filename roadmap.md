@@ -8,3 +8,4 @@
 - [x] Add accurate static homepage description and social-preview text.
 - [x] Correct blog structured-data dates and absolute article URLs; verify all five entries.
 - [ ] Per-page previews for non-JavaScript social crawlers: blocked by the current client-rendered hosting; requires a separately approved rendering upgrade.
+- [x] Apply AI-visibility updates: 7 AM - 11 PM opening hours everywhere + schema, fix testimonial doctor names, add /faq page, update contact FAQ hours, replace public llms.txt.

@@ -5,10 +5,10 @@ import ScrollReveal from "@/components/ScrollReveal";
 import SEOHead from "@/components/SEOHead";
 
 const testimonials = [
-  { name: "Srinivas Rao", condition: "Chronic Back Pain", text: "After suffering from severe lower back pain for 3 years, I finally found relief at We Care. Dr. Ramesh's treatment plan was thorough and I started feeling better within the first week. Now I can play with my grandchildren again!", rating: 5 },
+  { name: "Srinivas Rao", condition: "Chronic Back Pain", text: "After suffering from severe lower back pain for 3 years, I finally found relief at We Care. Dr. R. Chandrakaladar's treatment plan was thorough and I started feeling better within the first week. Now I can play with my grandchildren again!", rating: 5 },
   { name: "Lakshmi Devi", condition: "Post Knee Replacement", text: "The post-surgery rehabilitation at We Care was exceptional. The team was patient, encouraging, and highly skilled. I regained full mobility in my knee within 3 months. Highly recommend this clinic to anyone in Guntur.", rating: 5 },
-  { name: "Ravi Teja", condition: "Sports Injury — ACL Tear", text: "As a cricket player, my ACL injury felt like the end of my career. But Dr. Anil and the team at We Care gave me a comprehensive rehab program. I'm back on the field, stronger than before.", rating: 5 },
-  { name: "Padmavathi", condition: "Stroke Rehabilitation", text: "Dr. Priya's neurological rehabilitation program helped my father regain movement after a stroke. Her expertise and compassion made a difficult time much easier for our entire family.", rating: 5 },
+  { name: "Ravi Teja", condition: "Sports Injury — ACL Tear", text: "As a cricket player, my ACL injury felt like the end of my career. But Dr. R. Chandrakaladar and the team at We Care gave me a comprehensive rehab program. I'm back on the field, stronger than before.", rating: 5 },
+  { name: "Padmavathi", condition: "Stroke Rehabilitation", text: "Dr. M. Sailaja's neurological rehabilitation program helped my father regain movement after a stroke. Her expertise and compassion made a difficult time much easier for our entire family.", rating: 5 },
   { name: "Venkat Reddy", condition: "Frozen Shoulder", text: "I couldn't lift my arm for months. The physiotherapy sessions at We Care gradually restored my range of motion. The clinic is clean, modern, and the staff treats you like family.", rating: 5 },
   { name: "Anitha Kumari", condition: "Sciatica Pain", text: "The shooting pain down my leg made everyday life unbearable. We Care's pain management approach was drug-free and effective. Within 6 weeks I was pain-free. Best physiotherapy clinic in Guntur!", rating: 5 },
 ];
