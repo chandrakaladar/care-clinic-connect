@@ -15,12 +15,13 @@ const AnimatedCounter = ({ value, className }: AnimatedCounterProps) => {
     if (!isInView) return;
 
     const numericMatch = value.match(/^([\d,]+)/);
-    if (!numericMatch) {
+    const digits = numericMatch?.[1];
+    if (!numericMatch || !digits) {
       setDisplay(value);
       return;
     }
 
-    const target = parseInt(numericMatch[1].replace(/,/g, ""), 10);
+    const target = parseInt(digits.replace(/,/g, ""), 10);
     const suffix = value.slice(numericMatch[0].length);
     const duration = 1800;
     const steps = 50;

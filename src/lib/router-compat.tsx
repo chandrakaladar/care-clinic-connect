@@ -19,14 +19,19 @@ import { useMemo, useCallback, forwardRef, type ComponentProps, type ReactNode }
 
 function parseTo(to: string): { pathname: string; search?: Record<string, string>; hash?: string } {
   const [beforeHash, hashStr] = (to ?? "").split("#");
-  const [pathname, searchStr] = beforeHash.split("?");
-  return {
+  const [pathname, searchStr] = (beforeHash ?? "").split("?");
+  const result: { pathname: string; search?: Record<string, string>; hash?: string } = {
     // react-router keeps the current path for search-only ("?a=1") and
     // hash-only ("#section") targets; TanStack's "." means current route.
     pathname: pathname || ".",
-    search: searchStr ? Object.fromEntries(new URLSearchParams(searchStr)) : undefined,
-    hash: hashStr || undefined,
   };
+  if (searchStr) {
+    result.search = Object.fromEntries(new URLSearchParams(searchStr));
+  }
+  if (hashStr) {
+    result.hash = hashStr;
+  }
+  return result;
 }
 
 // ---------- useNavigate ----------
@@ -50,9 +55,9 @@ export function useNavigate(): NavigateFn {
     tsNav({
       to: pathname,
       search: search as never,
-      hash,
       state: options?.state as never,
-      replace: options?.replace,
+      ...(hash !== undefined ? { hash } : {}),
+      ...(options?.replace !== undefined ? { replace: options.replace } : {}),
     });
   }, [tsNav, router]) as NavigateFn;
 }
@@ -105,7 +110,11 @@ export function useSearchParams(): [URLSearchParams, (init: URLSearchParams | Re
             : new URLSearchParams(init);
       const searchObj: Record<string, string> = {};
       next.forEach((v, k) => { searchObj[k] = v; });
-      nav({ to: live.pathname, search: searchObj as never, replace: opts?.replace });
+      nav({
+        to: live.pathname,
+        search: searchObj as never,
+        ...(opts?.replace !== undefined ? { replace: opts.replace } : {}),
+      });
     },
     [nav, router],
   );
@@ -114,7 +123,7 @@ export function useSearchParams(): [URLSearchParams, (init: URLSearchParams | Re
 
 // ---------- Link ----------
 
-type LinkProps = Omit<ComponentProps<typeof TSLink>, "to"> & {
+export type LinkProps = Omit<ComponentProps<typeof TSLink>, "to"> & {
   to: string;
   replace?: boolean;
   state?: unknown;
@@ -131,9 +140,9 @@ export const Link = forwardRef<HTMLAnchorElement, LinkProps>(function Link(
       ref={ref as never}
       to={pathname as never}
       search={search as never}
-      hash={hash}
-      replace={replace}
       state={state as never}
+      {...(hash !== undefined ? { hash } : {})}
+      {...(replace !== undefined ? { replace } : {})}
       {...((rest ?? {}) as Record<string, unknown>)}
     >
       {children}
@@ -146,7 +155,15 @@ export const Link = forwardRef<HTMLAnchorElement, LinkProps>(function Link(
 
 export function Navigate({ to, replace, state }: { to: string; replace?: boolean; state?: unknown }) {
   const { pathname, search, hash } = parseTo(to);
-  return <TSNavigate to={pathname as never} search={search as never} hash={hash} state={state as never} replace={replace} />;
+  return (
+    <TSNavigate
+      to={pathname as never}
+      search={search as never}
+      state={state as never}
+      {...(hash !== undefined ? { hash } : {})}
+      {...(replace !== undefined ? { replace } : {})}
+    />
+  );
 }
 
 // ---------- Outlet ----------
@@ -155,4 +172,24 @@ export const Outlet = TSOutlet;
 
 // ---------- NavLink (minimal) ----------
 
-export const NavLink = Link;
+export type NavLinkProps = Omit<LinkProps, "className"> & {
+  className?: string | ((state: { isActive: boolean; isPending: boolean }) => string);
+};
+
+export const NavLink = forwardRef<HTMLAnchorElement, NavLinkProps>(function NavLink(
+  { className, to, ...rest },
+  ref,
+) {
+  const loc = tsLocation();
+  const { pathname } = parseTo(to);
+  const isActive = pathname !== "." && (loc.pathname === pathname || (pathname !== "/" && loc.pathname.startsWith(`${pathname}/`)));
+  const resolvedClassName = typeof className === "function" ? className({ isActive, isPending: false }) : className;
+  return (
+    <Link
+      ref={ref}
+      to={to}
+      {...(resolvedClassName !== undefined ? { className: resolvedClassName } : {})}
+      {...rest}
+    />
+  );
+});

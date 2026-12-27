@@ -14,8 +14,8 @@ export default function AppointmentAssistant() {
   const [storageError, setStorageError] = useState(false);
   const textarea = useRef<HTMLTextAreaElement>(null);
   const transport = useMemo(() => new DefaultChatTransport({
-    api: `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/appointment-assistant`,
-    headers: { apikey: import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY },
+    api: `${import.meta.env["VITE_SUPABASE_URL"]}/functions/v1/appointment-assistant`,
+    headers: { apikey: String(import.meta.env["VITE_SUPABASE_PUBLISHABLE_KEY"] ?? "") },
     fetch: async (url, init) => {
       const response = await fetch(url, init);
       if (!response.ok) {
